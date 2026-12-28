@@ -1,0 +1,31 @@
+========================================================================
+                     PROFESSIONAL SERVICES INVOICE
+========================================================================
+Vendor Name     : Vertex Consulting Group
+Vendor ID       : VND-1004
+Vendor Address  : 750 Market Street, Floor 12, San Francisco, CA 94102
+Tax Reg / GSTIN : 27AAACV9014K1Z8
+
+Invoice Number  : INV-2026-1004
+Invoice Date    : 2026-12-20
+Due Date        : 2027-01-19
+PO Number       : PO-88435
+Currency        : USD
+Bill To         : Enterprise Digital Transformation Office
+
+------------------------------------------------------------------------
+SERVICE BREAKDOWN
+------------------------------------------------------------------------
+Hours  Engagement Description                     Rate / Hr       Amount
+------------------------------------------------------------------------
+   20  Power Platform RPA Architecture Sprint       $210.00   $4,200.00
+   10  Agile Backlog & CoE Governance Workshop      $200.00   $2,000.00
+------------------------------------------------------------------------
+Subtotal        : $6,200.00
+Tax Rate        : 18.0%
+GST / Tax (18%) : $1,116.00
+Total Amount    : $7,316.00
+========================================================================
+Payment Terms   : Net 30 | Electronic Wire Only
+Email Subject   : [AP Invoice] INV-2026-1004 from Vertex Consulting Group
+========================================================================

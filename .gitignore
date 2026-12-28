@@ -1,0 +1,10 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local environment overrides and OS artifacts
+.env
+.DS_Store

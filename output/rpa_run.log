@@ -1,0 +1,28 @@
+2026-12-28 18:31:56,645 | INFO     | [Init_Config] Starting 'Enterprise Invoice & Email Triage RPA Solution' | Env=DEV | InputDir=/Users/chokkaraketankumar/Desktop/PROJECT/sample_data | OutputDir=/Users/chokkaraketankumar/Desktop/PROJECT/output | MaxRetries=3
+2026-12-28 18:31:56,645 | INFO     | [Main] Discovered 5 staged invoice file(s) for triage.
+2026-12-28 18:31:56,645 | INFO     | [Extract_Document] [CORR-20261228-001] Extracting fields from 'INV-2026-1001_AcmeCloud.pdf' (attempt 1/4)
+2026-12-28 18:31:56,657 | INFO     | [Validate_Schema] [CORR-20261228-001] Validating invoice=INV-2026-1001 vendor=VND-1001 total=5310.00
+2026-12-28 18:31:56,658 | INFO     | [Validate_Schema] [CORR-20261228-001] PASS: INV-2026-1001 (USD 5310.00)
+2026-12-28 18:31:56,658 | INFO     | [Extract_Document] [CORR-20261228-002] Extracting fields from 'INV-2026-1002_NorthstarLogistics.pdf' (attempt 1/4)
+2026-12-28 18:31:56,660 | INFO     | [Validate_Schema] [CORR-20261228-002] Validating invoice=INV-2026-1002 vendor=VND-1002 total=2183.00
+2026-12-28 18:31:56,660 | INFO     | [Validate_Schema] [CORR-20261228-002] PASS: INV-2026-1002 (USD 2183.00)
+2026-12-28 18:31:56,660 | INFO     | [Extract_Document] [CORR-20261228-003] Extracting fields from 'INV-2026-1003_ApexOfficeSupply.txt' (attempt 1/4)
+2026-12-28 18:31:56,661 | INFO     | [Validate_Schema] [CORR-20261228-003] Validating invoice=INV-2026-1003 vendor=VND-1003 total=1085.60
+2026-12-28 18:31:56,661 | INFO     | [Validate_Schema] [CORR-20261228-003] PASS: INV-2026-1003 (USD 1085.60)
+2026-12-28 18:31:56,661 | INFO     | [Extract_Document] [CORR-20261228-004] Extracting fields from 'INV-2026-1004_VertexConsulting.txt' (attempt 1/4)
+2026-12-28 18:31:56,661 | INFO     | [Validate_Schema] [CORR-20261228-004] Validating invoice=INV-2026-1004 vendor=VND-1004 total=7316.00
+2026-12-28 18:31:56,661 | INFO     | [Validate_Schema] [CORR-20261228-004] PASS: INV-2026-1004 (USD 7316.00)
+2026-12-28 18:31:56,661 | INFO     | [Extract_Document] [CORR-20261228-005] Extracting fields from 'INV-2026-1005_OrionHardware.pdf' (attempt 1/4)
+2026-12-28 18:31:56,663 | INFO     | [Validate_Schema] [CORR-20261228-005] Validating invoice=INV-2026-1005 vendor=VND-1005 total=2950.00
+2026-12-28 18:31:56,663 | WARNING  | [Main] [CORR-20261228-005] VALIDATION_ERROR on 'INV-2026-1005_OrionHardware.pdf': Total mismatch: extracted 2950.00, expected 2832.00 (subtotal 2400.00 + tax 432.00) | Retry 1/3 after 0.50s backoff
+2026-12-28 18:31:57,173 | INFO     | [Extract_Document] [CORR-20261228-005] Extracting fields from 'INV-2026-1005_OrionHardware.pdf' (attempt 2/4)
+2026-12-28 18:31:57,182 | INFO     | [Validate_Schema] [CORR-20261228-005] Validating invoice=INV-2026-1005 vendor=VND-1005 total=2950.00
+2026-12-28 18:31:57,182 | WARNING  | [Main] [CORR-20261228-005] VALIDATION_ERROR on 'INV-2026-1005_OrionHardware.pdf': Total mismatch: extracted 2950.00, expected 2832.00 (subtotal 2400.00 + tax 432.00) | Retry 2/3 after 1.00s backoff
+2026-12-28 18:31:58,187 | INFO     | [Extract_Document] [CORR-20261228-005] Extracting fields from 'INV-2026-1005_OrionHardware.pdf' (attempt 3/4)
+2026-12-28 18:31:58,191 | INFO     | [Validate_Schema] [CORR-20261228-005] Validating invoice=INV-2026-1005 vendor=VND-1005 total=2950.00
+2026-12-28 18:31:58,191 | WARNING  | [Main] [CORR-20261228-005] VALIDATION_ERROR on 'INV-2026-1005_OrionHardware.pdf': Total mismatch: extracted 2950.00, expected 2832.00 (subtotal 2400.00 + tax 432.00) | Retry 3/3 after 2.00s backoff
+2026-12-28 18:32:00,201 | INFO     | [Extract_Document] [CORR-20261228-005] Extracting fields from 'INV-2026-1005_OrionHardware.pdf' (attempt 4/4)
+2026-12-28 18:32:00,210 | INFO     | [Validate_Schema] [CORR-20261228-005] Validating invoice=INV-2026-1005 vendor=VND-1005 total=2950.00
+2026-12-28 18:32:00,211 | ERROR    | [Handle_Exception] [CORR-20261228-005] Exhausted 3 retries for 'INV-2026-1005_OrionHardware.pdf'. Routing to exceptions_queue.csv | Reason: Total mismatch: extracted 2950.00, expected 2832.00 (subtotal 2400.00 + tax 432.00)
+2026-12-28 18:32:00,235 | INFO     | [Update_Excel_Ledger] Wrote 4 approved row(s) to '/Users/chokkaraketankumar/Desktop/PROJECT/output/invoice_ledger.xlsx'.
+2026-12-28 18:32:00,235 | INFO     | [Main] Run completed in 3.591s | Total=5 | Approved=4 | Exceptions=1

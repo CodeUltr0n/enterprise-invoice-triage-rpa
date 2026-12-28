@@ -1,0 +1,2 @@
+correlation_id,timestamp_utc,source_file,invoice_number,vendor_id,exception_type,retry_count,max_retries,error_reason,queue_status
+CORR-20261228-005,2026-12-28T13:02:00Z,INV-2026-1005_OrionHardware.pdf,INV-2026-1005,VND-1005,VALIDATION_ERROR,3,3,"Total mismatch: extracted 2950.00, expected 2832.00 (subtotal 2400.00 + tax 432.00)",PENDING_MANUAL_REVIEW

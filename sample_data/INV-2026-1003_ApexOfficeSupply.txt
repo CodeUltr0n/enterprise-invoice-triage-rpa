@@ -1,0 +1,31 @@
+========================================================================
+                        TAX INVOICE / EMAIL EXTRACT
+========================================================================
+Vendor Name     : Apex Office Supply Co
+Vendor ID       : VND-1003
+Vendor Address  : 420 Commerce Pkwy, Suite 300, Austin, TX 78701
+Tax Reg / GSTIN : 29AABCA4812R1Z5
+
+Invoice Number  : INV-2026-1003
+Invoice Date    : 2026-12-18
+Due Date        : 2027-01-17
+PO Number       : PO-88419
+Currency        : USD
+Bill To         : Enterprise Operations - Accounts Payable (ap-invoices@enterprise.com)
+
+------------------------------------------------------------------------
+LINE ITEMS
+------------------------------------------------------------------------
+Qty  Description                                  Unit Price      Amount
+------------------------------------------------------------------------
+  4  Ergonomic Mesh Task Chairs (ProSeries)          $180.00     $720.00
+  2  Dual-Monitor Articulating Desk Mounts           $100.00     $200.00
+------------------------------------------------------------------------
+Subtotal        : $920.00
+Tax Rate        : 18.0%
+GST / Tax (18%) : $165.60
+Total Amount    : $1,085.60
+========================================================================
+Payment Terms   : Net 30 | Remit via ACH to Apex Office Supply Co
+Email Subject   : Invoice INV-2026-1003 - PO-88419 - Apex Office Supply Co
+========================================================================

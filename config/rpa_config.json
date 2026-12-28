@@ -1,0 +1,44 @@
+{
+  "solution_name": "Enterprise Invoice & Email Triage RPA Solution",
+  "environment": "DEV",
+  "paths": {
+    "input_dir": "sample_data",
+    "output_dir": "output",
+    "ledger_filename": "invoice_ledger.xlsx",
+    "exceptions_filename": "exceptions_queue.csv",
+    "log_filename": "rpa_run.log"
+  },
+  "retry_policy": {
+    "max_retries": 3,
+    "backoff_base_seconds": 0.5,
+    "backoff_multiplier": 2.0
+  },
+  "validation_rules": {
+    "required_fields": [
+      "invoice_number",
+      "invoice_date",
+      "vendor_id",
+      "vendor_name",
+      "currency",
+      "subtotal",
+      "tax_rate",
+      "tax_amount",
+      "total_amount"
+    ],
+    "vendor_id_pattern": "^VND-[0-9]{4}$",
+    "supported_currencies": ["USD", "INR", "EUR"],
+    "allowed_tax_rates": [0.0, 0.05, 0.12, 0.18, 0.28],
+    "amount_tolerance": 0.02,
+    "approved_vendors": {
+      "VND-1001": "Acme Cloud Infrastructure Pvt Ltd",
+      "VND-1002": "Northstar Logistics Corp",
+      "VND-1003": "Apex Office Supply Co",
+      "VND-1004": "Vertex Consulting Group",
+      "VND-1005": "Orion Hardware Systems Ltd"
+    }
+  },
+  "excel_settings": {
+    "ledger_sheet_name": "Invoice_Ledger",
+    "summary_sheet_name": "Run_Summary"
+  }
+}
